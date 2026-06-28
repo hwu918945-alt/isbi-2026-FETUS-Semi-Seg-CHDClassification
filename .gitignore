@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Challenge data and generated predictions
+data/
+input/
+output/
+outputs/
+predictions/
+tmp/
+*.h5
+*.hdf5
+*.tar
+*.tar.gz
+
+# Model artifacts and experiment logs
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+checkpoints/
+checkpoints_*/
+runs/
+logs/
+events.out.tfevents.*
+
+# Local profiling and visualization output
+profile_ms.json
+prob_plots/
