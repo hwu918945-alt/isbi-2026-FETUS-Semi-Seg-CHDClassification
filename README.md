@@ -200,9 +200,6 @@ FiLM, vote, and view-gating options.
 └── requirements.txt
 ```
 
-The existing Dockerfile is retained for the original competition workflow,
-but the supported public setup is the Python environment described above.
-
 ## Data and Competition Compliance
 
 The challenge rules require participants to sign a Data Use Agreement and
