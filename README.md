@@ -226,11 +226,20 @@ copyright headers.
 
 ## Citation
 
-When publishing results produced with this repository, cite the official
-FETUS 2026 challenge/data paper as required by the organizers and the DINOv3
-paper:
+When publishing results produced with this repository, cite this project paper,
+the official FETUS 2026 challenge/data paper as required by the organizers, and
+the DINOv3 paper:
 
 ```bibtex
+@inproceedings{wu2026semi,
+  title     = {Semi-Supervised Learning for Congenital Heart Disease Prediction in Fetal Echocardiography},
+  author    = {Wu, Haoyu and Sun, Yujie and Fan, Zexuan and Sun, Xiaowu},
+  booktitle = {2026 IEEE International Symposium on Biomedical Imaging (ISBI)},
+  year      = {2026},
+  doi       = {10.1109/ISBI61048.2026.11515567},
+  url       = {https://ieeexplore.ieee.org/document/11515567}
+}
+
 @article{simeoni2025dinov3,
   title   = {DINOv3},
   author  = {Sim{\'e}oni, Oriane and others},
@@ -238,9 +247,6 @@ paper:
   year    = {2025}
 }
 ```
-
-Project-specific citation information can be added here when the associated
-paper is publicly available.
 
 ## License
 
